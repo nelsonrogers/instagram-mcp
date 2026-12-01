@@ -26,7 +26,7 @@ classifiers = [
 ]
 dependencies = [
   "mcp>=2.3,<3",
-  "httpx>=0.27",
+  "httpx>=0.29.0",
   "tzdata>=2024.1; sys_platform == 'win32'",
   "pillow>=10.4",
 ]
@@ -50,7 +50,7 @@ include = ["src", "tests", "docs", "scripts", "README.md", "CHANGELOG.md", "LICE
 [dependency-groups]
 dev = [
   "pytest>=8.3",
-  "ruff>=0.8",
+  "ruff>=0.17.6",
   "mypy>=1.13",
 ]
 
